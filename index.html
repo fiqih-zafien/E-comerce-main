@@ -1,0 +1,286 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!--~~~~~~~~~~~~~~~ Remix Icon ~~~~~~~~~~~~~~~-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+
+  <!--~~~~~~~~~~~~~~~ Swiper's CSS ~~~~~~~~~~~~~~~-->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+
+  <link rel="stylesheet" href="./output.css">
+  <title>QQ_Gaming store</title>
+</head>
+
+<body>
+  <!--~~~~~~~~~~~~~~~ Header ~~~~~~~~~~~~~~~-->
+  <header id="navbar" class="bg-purple-950 fixed w-full top-0 left-0 z-50">
+    <nav class="container flex items-center justify-between h-16 sm:h-20">
+      <div class="font-Lobster sm:text-2xl">QQ_Gaming Store</div>
+
+      <div id="nav-menu"
+        class="absolute top-0 left-[-100%] min-h-[80vh] w-full bg-purple-950/80 backdrop-blur-sm flex items-center justify-center duration-300 overflow-hidden lg:static lg:min-h-fit lg:bg-transparent lg:w-auto">
+        <ul class="flex flex-col items-center gap-8 lg:flex-row">
+          <li>
+            <a href="#home" class="nav-link">Home</a>
+          </li>
+          <li>
+            <a href="aboutus.html" class="nav-link">About</a>
+          </li>
+          <li>
+            <a href="popular.html" class="nav-link">Popular</a>
+          </li>
+          <li>
+            <a href="review.html" class="nav-link">Review</a>
+          </li>
+        </ul>
+
+        <div class="absolute bottom-0 -right-10 opacity-90 lg:hidden">
+          <img src="assets/img/m-1.png" alt="" class="w-32">
+        </div>
+        <div class="absolute -top-5 -left-5 rotate-90 opacity-90 lg:hidden">
+          <img src="assets/img/m-2.png" alt="" class="w-32">
+        </div>
+      </div>
+
+      <div class="text-xl sm:text-3xl cursor-pointer z-50 lg:hidden">
+        <i class="ri-menu-line" id="hamburger"></i>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!--~~~~~~~~~~~~~~~ Home ~~~~~~~~~~~~~~~-->
+    <section id="home" class="relative">
+      <div class="container">
+        <!-- cahaya -->
+        <div
+          class="w-64 h-64 bg-purple-700 rounded-full blur-3xl -z-10 opacity-40 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
+        </div>
+        <div class="w-64 h-64 bg-purple-700 rounded-full blur-3xl -z-10 opacity-40 absolute right-0 bottom-0">
+        </div>
+
+
+        <div class="flex flex-col items-center gap-5 lg:flex-row">
+          <!-- content -->
+          <div class="w-full space-y-5 lg:w-1/2">
+            <h1>
+              <span class="text-purple-500">Gaming</span> set up <br>
+              with a
+              <span class="text-purple-500">build</span> of <br>
+              good quality
+            </h1>
+            <p class="text-slate-300 font-Jost">
+              Temukan paket PC gaming, desain, atau kantor yang sesuai dengan kebutuhan dan budget Anda. Kualitas
+              terjamin dan performa maksimal !
+            </p>
+            <div class="flex flex-col gap-2 sm:flex-row md:gap-4 lg:pt-5 xl:pt-10">
+              <button class="btn">
+                <a href="popular.html"><span>Shop Now</span></a>
+                <i class="ri-shopping-cart-line"></i>
+              </button>
+              <button class="btn btn_outline">
+                <a href="aboutus.html"><span>Know More</span></a>
+                <i class="ri-customer-service-2-line"></i>
+              </button>
+            </div>
+            <p class="text-xs font-Jost text-slate-300">
+              You will get 30-days free trial.
+            </p>
+            <div class="flex items-center gap-5 text-lg lg:pt-10">
+              <i class="ri-facebook-fill text-slate-300 hover:bg-purple-500 duration-300 cursor-pointer"></i>
+              <i class="ri-twitter-x-line text-slate-300 hover:bg-purple-500 duration-300 cursor-pointer text-base"></i>
+              <i class="ri-instagram-line text-slate-300 hover:bg-purple-500 duration-300 cursor-pointer"></i>
+              <i class="ri-linkedin-fill text-slate-300 hover:bg-purple-500 duration-300 cursor-pointer"></i>
+            </div>
+          </div>
+
+          <!-- image -->
+          <div class="w-full relative lg:w-1/2">
+            <img src="assets/img/hmm.png" alt="">
+
+            <!-- leaf -->
+            <div class="absolute -top-10 right-0 opacity-30 xl:top-5 animate-movingY">
+              <i class="ri-cpu-line text-6xl text-purple-500"></i>
+            </div>
+            <div class="absolute bottom-0 left-0 opacity-30 xl:bottom-12 animate-rotating">
+              <i class="ri-gamepad-line text-6xl text-purple-500"></i>
+            </div>
+            <div class="hidden absolute -top-8 -left-5 opacity-30 lg:block animate-scalingUP">
+              <i class="ri-computer-line text-6xl text-purple-500"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--~~~~~~~~~~~~~~~ Services ~~~~~~~~~~~~~~~-->
+    <div class="bg-white text-purple-900 py-20 pb-48">
+      <div class="container w-full grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <!-- card 1 -->
+        <div
+          class="border border-purple-900 p-5 cursor-pointer rounded-md hover:shadow-2xl hover-translate-y-1 duration-300 space-y-5">
+          <div class="flex items-center gap-5">
+            <i class="ri-truck-line text-3xl md:text-4xl xl:text-5xl"></i>
+            <p class="md:text-lg font-bold">
+              Pengiriman Cepat <br>
+              & Aman
+            </p>
+          </div>
+          <p class="font-Lobster">
+            Setiap unit dikemas aman dengan bubble wrap tebal dan packing kayu, serta dilindungi asuransi pengiriman
+            penuh.
+          </p>
+        </div>
+        <!-- card 2 -->
+        <div
+          class="border border-purple-900 p-5 cursor-pointer rounded-md hover:shadow-2xl hover-translate-y-1 duration-300 space-y-5">
+          <div class="flex items-center gap-5">
+            <i class="ri-customer-service-line text-3xl md:text-4xl xl:text-5xl"></i>
+            <p class="md:text-lg font-bold">
+              Support Teknis <br>
+              Handal
+            </p>
+          </div>
+          <p class="font-Lobster">
+            Tim ahli kami siap membantu Anda jika mengalami kendala teknis atau memiliki pertanyaan seputar PC Anda.
+          </p>
+        </div>
+        <!-- card 3 -->
+        <div
+          class="border border-purple-900 p-5 cursor-pointer rounded-md hover:shadow-2xl hover-translate-y-1 duration-300 space-y-5">
+          <div class="flex items-center gap-5">
+            <i class="ri-shield-check-line text-3xl md:text-4xl xl:text-5xl"></i>
+            <p class="md:text-lg font-bold">
+              Komponen Asli <br>
+              & Bergaransi
+            </p>
+          </div>
+          <p class="font-Lobster">
+            Kami hanya menggunakan komponen 100% original dari distributor resmi, lengkap dengan garansi penuh.
+          </p>
+        </div>
+        <!-- card 4 -->
+        <div
+          class="border border-purple-900 p-5 cursor-pointer rounded-md hover:shadow-2xl hover-translate-y-1 duration-300 space-y-5">
+          <div class="flex items-center gap-5">
+            <i class="ri-money-dollar-circle-line text-3xl md:text-4xl xl:text-5xl"></i>
+            <p class="md:text-lg font-bold">
+              Harga <br>
+              Kompetitif
+            </p>
+          </div>
+          <p class="font-Lobster">
+            Dapatkan penawaran harga terbaik dan rakitan berkualitas tinggi yang paling sesuai dengan budget Anda.
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!--~~~~~~~~~~~~~~~ Footer ~~~~~~~~~~~~~~~-->
+  <footer class="bg-fuchsia-100 text-purple-950 pt-20 pb-10 md:pt-28 relative">
+    <!-- newsletter -->
+    <div class="container text-white absolute top-0 right-0 left-0 -translate-y-1/2">
+      <div class="bg-purple-900 px-10 pt-5 pb-10 space-y-5 rounded-md">
+        <h3><span class="text-fuchsia-500">Kirim</span> pesan review kamu terhadap toko</h3>
+
+        <div class="flex flex-col md:flex-row gap-1">
+          <input type="email" placeholder="your email" class="w-full px-5 py-3 text-purple-900 rounded-md outline-none">
+          <button
+            class="flex items-center gap-1 bg-purple-950 px-5 py-3 rounded-md hover:opacity-80 duration-300 justify-center">
+            <span>Kirim</span>
+            <i class="ri-send-plane-2-fill"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- social icon -->
+    <div class="container mt-16 mb-10">
+      <div class="border-b border-purple-500 relative">
+        <div class="absolute top-0 transform -translate-y-1/2 left-0 right-0 max-w-36 mx-auto">
+          <div class="bg-fuchsia-100 text-lg text-center space-x-2">
+            <i class="ri-facebook-fill hover:text-fuchsia-500 duration-300 cursor-pointer"></i>
+            <i class="ri-twitter-x-line hover:text-fuchsia-500 duration-300 cursor-pointer text-base"></i>
+            <i class="ri-instagram-line hover:text-fuchsia-500 duration-300 cursor-pointer"></i>
+            <i class="ri-linkedin-fill hover:text-fuchsia-500 duration-300 cursor-pointer"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- content -->
+    <div
+      class="container grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 text-center md:text-start">
+      <!-- item -->
+      <div>
+        <div class="text-7xl text-purple-700 text-center inline-block ">
+          <i class="ri-computer-line"></i>
+          <p class="font-Lobster text-xl sm:text-2xl">QQ_Gaming Store</p>
+        </div>
+      </div>
+
+      <!-- item -->
+      <div>
+        <p class="mb-5 font-bold text-xl">Quick Link</p>
+
+        <div class="flex flex-col gap-1">
+          <a href="https://wa.me">Paket gaming</a>
+          <a href="https://wa.me">Paket design</a>
+          <a href="https://wa.me">Komponen</a>
+          <a href="https://wa.me">Aksesoris</a>
+          <a href="https://wa.me">Pengiriman</a>
+        </div>
+      </div>
+
+      <!-- item -->
+      <div>
+        <p class="mb-5 font-bold text-xl">Layanan populer</p>
+
+        <div class="flex flex-col gap-1">
+          <a href="https://wa.me">Jasa rakit pc</a>
+          <a href="https://wa.me">Upgrade komponen</a>
+          <a href="https://wa.me">Service & Maintenance </a>
+          <a href="https://wa.me">Konsultasi spek</a>
+        </div>
+      </div>
+
+      <!-- item -->
+      <div>
+        <p class="mb-5 font-bold text-xl">Contact Us</p>
+
+        <div class="flex flex-col gap-1">
+          <a href="https://wa.me/6285664540198">+62-85664540198</a>
+          <a href="mailto:QQ_Gaming@Store.com">QQ_Gaming@Store.com</a>
+          <a href="https://www.google.com/maps/place/jl.+dimana+kamu+berada+no.+D1+21Tu+blck.+kami+ada">jl. dimana kamu berada no. D1 21Tu blck. kami ada</a>
+        </div>
+      </div>
+    </div>
+    <!-- copyright -->
+    <div class="container">
+      <p class="text-center mt-10 opacity-50">Copyright &copy; 2025 Josiss bolo. sarjana little trees. QQ _ Gaming Store
+      </p>
+    </div>
+
+    <!-- logo -->
+    <div class="absolute  bottom-0 left-0 opacity-20 pointer-events-none">
+      <img src="assets/img/bckfoot-1.png" alt="" class="w-full lg:w-1/2">
+    </div>
+  </footer>
+
+  <!--~~~~~~~~~~~~~~~ Scroll Up ~~~~~~~~~~~~~~~-->
+  <a href="#" id="scroll_up"
+    class="fixed right-4 -bottom-1/2 bg-purple-500 shadow-sm inline-block px-3 py-1 md:px-4 md:py-2 rounded-md text-lg z-50 hover:-translate-y-1 duration-300">
+    <i class="ri-arrow-up-line"></i>
+  </a>
+
+  <!--~~~~~~~~~~~~~~~ Swiper JS ~~~~~~~~~~~~~~~-->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+  <!--~~~~~~~~~~ mainjs ~~~~~~~~~~-->
+  <script src="main.js"></script>
+</body>
+
+</html>

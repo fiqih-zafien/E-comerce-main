@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--~~~~~~~~~~~~~~~ Remix Icon ~~~~~~~~~~~~~~~-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+
+    <!--~~~~~~~~~~~~~~~ Swiper's CSS ~~~~~~~~~~~~~~~-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+
+    <link rel="stylesheet" href="./output.css">
+    <title>QQ_Gaming store</title>
+</head>
+
+<body>
+    <!--~~~~~~~~~~~~~~~ Header ~~~~~~~~~~~~~~~-->
+    <header id="navbar" class="bg-purple-950 fixed w-full top-0 left-0 z-50">
+        <nav class="container flex items-center justify-between h-16 sm:h-20">
+            <div class="font-Lobster sm:text-2xl">QQ_Gaming Store</div>
+
+            <div id="nav-menu"
+                class="absolute top-0 left-[-100%] min-h-[80vh] w-full bg-purple-950/80 backdrop-blur-sm flex items-center justify-center duration-300 overflow-hidden lg:static lg:min-h-fit lg:bg-transparent lg:w-auto">
+                <ul class="flex flex-col items-center gap-8 lg:flex-row">
+                    <li>
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li>
+                        <a href="aboutus.html" class="nav-link">About</a>
+                    </li>
+                    <li>
+                        <a href="#popular" class="nav-link">Popular</a>
+                    </li>
+                    <li>
+                        <a href="review.html" class="nav-link">Review</a>
+                    </li>
+                </ul>
+
+                <div class="absolute bottom-0 -right-10 opacity-90 lg:hidden">
+                    <img src="assets/img/m-1.png" alt="" class="w-32">
+                </div>
+                <div class="absolute -top-5 -left-5 rotate-90 opacity-90 lg:hidden">
+                    <img src="assets/img/m-2.png" alt="" class="w-32">
+                </div>
+            </div>
+
+            <div class="text-xl sm:text-3xl cursor-pointer z-50 lg:hidden">
+                <i class="ri-menu-line" id="hamburger"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!--~~~~~~~~~~~~~~~ Popular ~~~~~~~~~~~~~~~-->
+    <section id="popular" class="bg-purple-900">
+        <div class="flex flex-col items-center gap-3 text-center mb-40 md:mb-28">
+            <h2 class="tittle">The Most</h2>
+            <p class="max-w-2xl">Popular Set-Up</p>
+        </div>
+
+        <div class="container w-full grid grid-cols-1 gap-x-8 gap-y-36 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            <!-- card 1 -->
+            <div class="popular_card bg-purple-950 p-10 pt-24 rounded-md relative">
+                <img src="assets/img/cr-1.png" alt="oke"
+                    class="w-56 absolute -top-5 left-1/2 transform -translate-x-1/2 -translate-y-1/2 duration-500">
+
+                <p>Packet Gaming "Enthausiast"</p>
+                <h3>Ryzen 5 + RTX 4060</h3>
+
+                <div>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-half-fill"></i>
+                    <i class="ri-star-line text-gray-400"></i>
+                    <i class="ri-star-line text-gray-400"></i>
+                </div>
+
+                <div class="flex items-center justify-between">
+                    <p class="text-xl">Rp 15.000.000</p>
+
+                    <button class="bg-fuchsia-500 px-2 py-1 rounded-sm">
+                        <i class="ri-shopping-cart-fill"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- card 2 -->
+            <div class="popular_card bg-purple-950 p-10 pt-24 rounded-md relative">
+                <img src="assets/img/cr-2.png" alt="oke"
+                    class="w-56 absolute -top-5 left-1/2 transform -translate-x-1/2 -translate-y-1/2 duration-500">
+
+                <p>Packet Design "Creator"</p>
+                <h3>Core i7 + RTX 4070</h3>
+
+                <div>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-half-fill"></i>
+                    <i class="ri-star-line text-gray-400"></i>
+                    <i class="ri-star-line text-gray-400"></i>
+                </div>
+
+                <div class="flex items-center justify-between">
+                    <p class="text-xl">Rp 16.000.000</p>
+
+                    <button class="bg-fuchsia-500 px-2 py-1 rounded-sm">
+                        <i class="ri-shopping-cart-fill"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- card 3 -->
+            <div class="popular_card bg-purple-950 p-10 pt-24 rounded-md relative">
+                <img src="assets/img/cr-3.png" alt="oke"
+                    class="w-56 absolute -top-5 left-1/2 transform -translate-x-1/2 -translate-y-1/2 duration-500">
+
+                <p>Paket Kantor "Productive"</p>
+                <h3>Core i3 + SSD 1TB</h3>
+
+                <div>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-half-fill"></i>
+                    <i class="ri-star-line text-gray-400"></i>
+                    <i class="ri-star-line text-gray-400"></i>
+                </div>
+
+                <div class="flex items-center justify-between">
+                    <p class="text-xl">Rp 8.000.000</p>
+
+                    <button class="bg-fuchsia-500 px-2 py-1 rounded-sm">
+                        <i class="ri-shopping-cart-fill"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- card 4 -->
+            <div class="popular_card bg-purple-950 p-10 pt-24 rounded-md relative">
+                <img src="assets/img/cr-4.png" alt="oke"
+                    class="w-56 absolute -top-5 left-1/2 transform -translate-x-1/2 -translate-y-1/2 duration-500">
+
+                <p>Paket "Budget Gaming"</p>
+                <h3>Ryzen 3 + GTX 1650</h3>
+
+                <div>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-half-fill"></i>
+                    <i class="ri-star-line text-gray-400"></i>
+                    <i class="ri-star-line text-gray-400"></i>
+                </div>
+
+                <div class="flex items-center justify-between">
+                    <p class="text-xl">Rp 14.000.00</p>
+
+                    <button class="bg-fuchsia-500 px-2 py-1 rounded-sm">
+                        <i class="ri-shopping-cart-fill"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--~~~~~~~~~~ mainjs ~~~~~~~~~~-->
+    <script src="main.js"></script>
+</body>
+
+</html>

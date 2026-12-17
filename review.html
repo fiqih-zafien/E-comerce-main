@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--~~~~~~~~~~~~~~~ Remix Icon ~~~~~~~~~~~~~~~-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+
+    <!--~~~~~~~~~~~~~~~ Swiper's CSS ~~~~~~~~~~~~~~~-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+
+    <link rel="stylesheet" href="./output.css">
+    <title>QQ_Gaming Store</title>
+</head>
+
+<body>
+    <!--~~~~~~~~~~~~~~~ Header ~~~~~~~~~~~~~~~-->
+    <header id="navbar" class="bg-purple-950 fixed w-full top-0 left-0 z-50">
+        <nav class="container flex items-center justify-between h-16 sm:h-20">
+            <div class="font-Lobster sm:text-2xl">QQ_Gaming store</div>
+
+            <div id="nav-menu"
+                class="absolute top-0 left-[-100%] min-h-[80vh] w-full bg-purple-950/80 backdrop-blur-sm flex items-center justify-center duration-300 overflow-hidden lg:static lg:min-h-fit lg:bg-transparent lg:w-auto">
+                <ul class="flex flex-col items-center gap-8 lg:flex-row">
+                    <li>
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li>
+                        <a href="aboutus.html" class="nav-link">About</a>
+                    </li>
+                    <li>
+                        <a href="popular.html" class="nav-link">Popular</a>
+                    </li>
+                    <li>
+                        <a href="#review" class="nav-link">Review</a>
+                    </li>
+                </ul>
+
+                <div class="absolute bottom-0 -right-10 opacity-90 lg:hidden">
+                    <img src="assets/img/m-1.png" alt="" class="w-32">
+                </div>
+                <div class="absolute -top-5 -left-5 rotate-90 opacity-90 lg:hidden">
+                    <img src="assets/img/m-2.png" alt="" class="w-32">
+                </div>
+            </div>
+
+            <div class="text-xl sm:text-3xl cursor-pointer z-50 lg:hidden">
+                <i class="ri-menu-line" id="hamburger"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!--~~~~~~~~~~~~~~~ Review ~~~~~~~~~~~~~~~-->
+    <section id="review" class="relative overflow-hidden mb-20 md:mb-28">
+
+        <div class="absolute -top-8 -left-12 opacity-50">
+            <img src="assets/img/leaf-4.png" alt="#" class="w-40 md:w-52 xl:w-64">
+        </div>
+
+        <div class="flex flex-col items-center gap-3 text-center mb-10  md:mb-20">
+            <h2 class="tittle">Review Pelanggan</h2>
+            <p class="max-w-2xl">review paket PC terjual</p>
+        </div>
+
+        <div class="container">
+            <div class="swiper py-12">
+                <ul class="swiper-wrapper">
+                    <li class="swiper-slide">
+                        <div class="flex flex-col gap-5 bg-purple-900 rounded-md p-6">
+                            <p>Rakitan pc oke banget paket gaming nya, joss boloo</p>
+                            <div class="flex items-center">
+                                <img src="assets/img/f-1.jpg" alt="ripiw" class="w-12 h-12 rounded-full">
+                                <div class="ml-3">
+                                    <p class="uppercase text-fuchsia-500">Alex knalpot</p>
+                                    <p>Remaja masjid</p>
+                                </div>
+                            </div>
+                            <i class="ri-double-quotes-r text-4xl ml-auto"></i>
+                        </div>
+                    </li>
+
+                    <li class="swiper-slide">
+                        <div class="flex flex-col gap-5 bg-purple-900 rounded-md p-6">
+                            <p>store josjiss rakitan oke banget ty ty pak de</p>
+                            <div class="flex items-center">
+                                <img src="assets/img/f-1.jpg" alt="ripiw" class="w-12 h-12 rounded-full">
+                                <div class="ml-3">
+                                    <p class="uppercase text-fuchsia-500">Agus spion</p>
+                                    <p>Pengusaha bekicot</p>
+                                </div>
+                            </div>
+                            <i class="ri-double-quotes-r text-4xl ml-auto"></i>
+                        </div>
+                    </li>
+
+                    <li class="swiper-slide">
+                        <div class="flex flex-col gap-5 bg-purple-900 rounded-md p-6">
+                            <p>lololo store ternama wayahe upload rtx baru boloo</p>
+                            <div class="flex items-center">
+                                <img src="assets/img/f-1.jpg" alt="ripiw" class="w-12 h-12 rounded-full">
+                                <div class="ml-3">
+                                    <p class="uppercase text-fuchsia-500">budi spedometer</p>
+                                    <p>sarjana little trees</p>
+                                </div>
+                            </div>
+                            <i class="ri-double-quotes-r text-4xl ml-auto"></i>
+                        </div>
+                    </li>
+
+                    <li class="swiper-slide">
+                        <div class="flex flex-col gap-5 bg-purple-900 rounded-md p-6">
+                            <p>oke bolo, ncen oke tidak bisa berkata kata jooss</p>
+                            <div class="flex items-center">
+                                <img src="assets/img/f-1.jpg" alt="ripiw" class="w-12 h-12 rounded-full">
+                                <div class="ml-3">
+                                    <p class="uppercase text-fuchsia-500">budispeed</p>
+                                    <p>lacoste</p>
+                                </div>
+                            </div>
+                            <i class="ri-double-quotes-r text-4xl ml-auto"></i>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!--~~~~~~~~~~~~~~~ Swiper JS ~~~~~~~~~~~~~~~-->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!--~~~~~~~~~~ mainjs ~~~~~~~~~~-->
+    <script src="main.js"></script>
+</body>
+
+</html>
